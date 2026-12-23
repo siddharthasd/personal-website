@@ -2552,7 +2552,7 @@
             <span class="event-badge badge--fed">FOMC</span>
             <div class="event-title">Dec 8&ndash;10: 10Y and 30Y reopenings and November CPI &mdash; long end held <span class="status-pill status-confirmed">Confirmed</span></div>
           </div>
-          <div class="event-detail">10Y reopening (Dec 8, $39B): 4.977%, B/C 2.64, indirect 73.4%, dealers 4.0%, stopped through when-issued by ~0.5bp. 30Y reopening (Dec 10, $22B): 5.300%, B/C 2.57 (Nov 2.36), indirect 70.8%, dealers 8.1%, but a ~+1.1bp tail (largest since June; trade press) (TreasuryDirect). November CPI (BLS, Dec 10): headline &minus;0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y &mdash; in line, below the 3.26% core PCE of October. November PPI (Dec 15): 5.7% y/y.</div>
+          <div class="event-detail">10Y reopening (Dec 8, $39B): 4.977%, B/C 2.64, indirect 73.4%, dealers 4.0%, stopped through when-issued by ~0.5bp. 30Y reopening (Dec 10, $22B): 5.300%, B/C 2.57 (Nov 2.36), indirect 70.8%, dealers 8.1%, but a ~+1.1bp tail (trade press) (TreasuryDirect). November CPI (BLS, Dec 10): headline &minus;0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y &mdash; in line, below the 3.26% core PCE of October. November PPI (Dec 15): 5.7% y/y.</div>
           <div class="event-signal">Driver 9c: demand was adequate at both reopenings (B/C above the 2.40 watch line, dealers well under 12%), so the alarm scenario did not materialise; the 30Y tail keeps the long end on watch.</div>
         </div>
 
@@ -2944,7 +2944,7 @@
 <!--
 ═══════════════════════════════════════════════════════════════════
   RATE FRAGILITY INDEX (RFI) — FORMULA DOCUMENTATION
-  Last updated: Sep 2026
+  Last updated: 22 Dec 2026
   Method: OLS regression on 20 monthly data points (Jan 2025 – Aug 2026)
 ═══════════════════════════════════════════════════════════════════
 
@@ -2976,7 +2976,7 @@
     Condition B: (UST 30Y − UST 10Y) > 1.00% (100 bps)
   Bonus magnitude: not yet empirically determined (never fired in history).
   Estimated range +0.04 to +0.06 based on the scale of the index.
-  As of Oct 2026: Condition A met (~5.60%), Condition B NOT met (~36 bps). Bonus inactive.
+  As of 22 Dec 2026: Condition A met (5.41%), Condition B NOT met (39 bps). Bonus inactive.
 
   THRESHOLDS
   ──────────
@@ -2984,14 +2984,14 @@
   Amber  ≥ 0.30  — warning level
   Red    ≥ 0.55  — alarm level
 
-  WORKED EXAMPLE — Sep 2026 (as of Sep 26, 2026 — post-FOMC yield spike)
+  WORKED EXAMPLE — 22 Dec 2026
   ──────────────────────────────────────────────────────────────────────────────────
-  JGB 10Y  = ~3.08%  (est. — BOJ Sep 25; highest since Aug 1996)
-  UST 30Y  = 5.47%   (confirmed — Fed H.15 Sep 24)
-  RFI      = −0.6816 + (0.0549 × 3.08) + (0.1852 × 5.47)
-           = −0.6816 + 0.1691 + 1.0131
-           = 0.5006  → rounded to 0.50
-  Bear-steepener bonus: NOT active (30Y−10Y = 5.47−5.18 = 29 bps; need > 100 bps)
+  JGB 10Y  = 2.754%  (MOF jgbcme.csv, Dec 22)
+  UST 30Y  = 5.41%   (Treasury.gov par yield, Dec 22)
+  RFI      = −0.6816 + (0.0549 × 2.754) + (0.1852 × 5.41)
+           = −0.6816 + 0.1512 + 1.0019
+           = 0.4715  → rounded to 0.47
+  Bear-steepener bonus: NOT active (30Y−10Y = 5.41−5.02 = 39 bps; need > 100 bps)
 
   HOW TO UPDATE
   ─────────────
@@ -3017,7 +3017,7 @@
       </button>
     </div>
     <div class="mds-body">
-      <div class="mds-note">Month-end closes. Sep 2026 is confirmed Sep 29 close. Oct 2026 is the 29 Oct estimate (not revised to final month-end). Nov 2026 is now the Nov 30 month-end close (Treasury.gov par yields 3Y 4.74 / 10Y 4.93 / 30Y 5.31, TIPS 10Y 2.78; JGB 10Y 2.71 (MOF); RFI 0.45; Silver ~$42.9 and Gold ~$3,666 futures settles (247wallst/CME, not verified on CME) &#8212; silver &#8722;12.6% on the month, worst November since 2000, intramonth low below $40 on Nov 25; COMEX Registered ~97.4 moz (Nov 27, single source); SHFE ~41.1 moz (1,277.5t, Nov 19, single source); USD/INR 93.0 (H.10 Nov 27); India FX reserves $699.4bn (week ended Nov 27, RBI); HY OAS 360bps (FRED Nov 30); MCX ~155 (Nov 30 morning)). Dec 2026&#8224; is the <strong>22 Dec 2026 snapshot</strong> (post-FOMC; authoritative sources, independently re-audited): <strong>Fed Funds 4.25% (Dec 9 FOMC +25bp to 4.00&#8211;4.25%, 12&#8211;0; SEP median 4.6% for end-2027)</strong>; Treasury.gov par 3Y 4.85 / 10Y 5.02 / 30Y 5.41, TIPS 10Y 2.86 (Dec 22); JGB 10Y 2.75 (MOF Dec 22; BOJ hiked to 1.50% Dec 18); RFI 0.47 (no bonus: 30Y&#8722;10Y 0.39); USD/JPY 161.7 and USD/INR 92.3 are Fed H.10 Dec 18 (latest published); M2 $23.62tn is November H.6 (released Dec 22; Oct corrected to 23.53, Nov to 23.62); COMEX Registered 72.2 moz (goldsilver.ai / metalcharts CME warehouse data, Dec 21&#8211;22 &#8212; below the 80 moz alarm line, &#8722;29 moz in 30 days); HY OAS 357bps (FRED Dec 21; peak 391 Dec 15); India FX reserves 702.0 (RBI data via DD India, week ended Dec 11). Silver ~$41.4 and gold ~$3,600 are Dec 22 spot closes (Kitco/metalcharts; Mar-27 SI ~41.35 and Feb-27 GC ~3,607 per Yahoo &#8212; not CME-verified); G/S ~87. Silver Shanghai ~46.2 = SGE +11.7% gross over US spot (metalcharts Dec 22; ~&#8722;1% ex-VAT); Gold Shanghai not found. Silver backwardation &#8212; : spot&#8211;3M +30&#162; contango (goldsilver.ai, Dec 17). WTI ~78 is EIA/FRED spot Dec 15 (latest official; Dec 22 front-month settled ~$84.3 per trade press); DXY ~106.2 (Kitco Dec 22, not official). MCX ~147 (Mar-27 contract Dec 22, trade press). LSTA distress ~8.5% for Nov (PitchBook LCD 8.54%, search-snippet only) and dual-track default ~3.0% (2.96%, snippet only) &#8212; carried to Dec. SHFE ~41.1 is stale (Nov 19). Private credit: big-four BDC Q3 non-accruals at cost ARCC 2.4, FSK 6.4, OBDC 2.9, GBDC 3.3 &#8594; weighted ~3.6%. BDC P/NAV, HY distress, loan bid, CLO, refi and PIK rows carried forward. Values marked ~ are estimates. 2026 columns highlighted. Threshold colours on private credit rows: <span style="color:#D97706;font-weight:600">amber-light = watch</span>, <span style="color:#B45309;font-weight:600">amber = warning</span>, <span style="color:#DC2626;font-weight:600">red = alarm</span>, <span style="color:#7C2D12;font-weight:600">deep-red = crisis</span>.</div>
+      <div class="mds-note">Month-end closes. Sep 2026 is confirmed Sep 29 close. Oct 2026 is the 29 Oct estimate (not revised to final month-end). Nov 2026 is now the Nov 30 month-end close (Treasury.gov par yields 3Y 4.74 / 10Y 4.93 / 30Y 5.31, TIPS 10Y 2.78; JGB 10Y 2.71 (MOF); RFI 0.45; Silver ~$42.9 and Gold ~$3,666 futures settles (247wallst/CME, not verified on CME) &#8212; silver &#8722;12.6% on the month, worst November since 2000, intramonth low below $40 on Nov 25; COMEX Registered ~97.4 moz (Nov 27, single source); SHFE ~41.1 moz (1,277.5t, Nov 19, single source); USD/INR 93.0 (H.10 Nov 27); India FX reserves $699.4bn (week ended Nov 27, RBI); HY OAS 360bps (FRED Nov 30); MCX ~155 (Nov 30 morning)). Dec 2026&#8224; is the <strong>22 Dec 2026 snapshot</strong> (post-FOMC; authoritative sources, independently re-audited): <strong>Fed Funds 4.25% (Dec 9 FOMC +25bp to 4.00&#8211;4.25%, 12&#8211;0; SEP median 4.6% for end-2027)</strong>; Treasury.gov par 3Y 4.85 / 10Y 5.02 / 30Y 5.41, TIPS 10Y 2.86 (Dec 22); JGB 10Y 2.75 (MOF Dec 22; BOJ hiked to 1.50% Dec 18); RFI 0.47 (no bonus: 30Y&#8722;10Y 0.39); USD/JPY 161.7 and USD/INR 92.3 are Fed H.10 Dec 18 (latest published); M2 $23.62tn is November H.6 (released Dec 22; Oct corrected to 23.53, Nov to 23.62); COMEX Registered 72.2 moz (goldsilver.ai / metalcharts CME warehouse data, Dec 21&#8211;22 &#8212; below the 80 moz alarm line, &#8722;29 moz in 30 days); HY OAS 357bps (FRED Dec 21; peak 391 Dec 15); India FX reserves 702.0 (RBI data via DD India, week ended Dec 11). Silver ~$41.4 and gold ~$3,600 are Dec 22 spot closes (Kitco/metalcharts; Mar-27 SI ~41.35 and Feb-27 GC ~3,607 per Yahoo &#8212; not CME-verified); G/S ~87. Silver Shanghai ~46.2 = SGE +11.7% gross over US spot (metalcharts Dec 22; ~&#8722;1% ex-VAT); Gold Shanghai not found. Silver backwardation &#8212; (none): spot&#8211;3M +30&#162; contango (goldsilver.ai, Dec 17). WTI ~78 is EIA/FRED spot Dec 15 (latest official; Dec 22 front-month settled ~$84.3 per trade press); DXY ~106.2 (Kitco Dec 22, not official). MCX ~147 (Mar-27 contract Dec 22, trade press). LSTA distress ~8.5% for Nov (PitchBook LCD 8.54%, search-snippet only) and dual-track default ~3.0% (2.96%, snippet only) &#8212; carried to Dec. SHFE ~41.1 is stale (Nov 19). Private credit: big-four BDC Q3 non-accruals at cost ARCC 2.4, FSK 6.4, OBDC 2.9, GBDC 3.3 &#8594; weighted ~3.6%. BDC P/NAV, HY distress, loan bid, CLO, refi and PIK rows carried forward. Values marked ~ are estimates. 2026 columns highlighted. Threshold colours on private credit rows: <span style="color:#D97706;font-weight:600">amber-light = watch</span>, <span style="color:#B45309;font-weight:600">amber = warning</span>, <span style="color:#DC2626;font-weight:600">red = alarm</span>, <span style="color:#7C2D12;font-weight:600">deep-red = crisis</span>.</div>
       <div class="mds-table-wrap">
         <table class="mds-table">
           <thead>
@@ -3040,7 +3040,7 @@
               Notes  : Only two inputs explain virtually all variance — do not add other variables.
                        Recalculate fresh every update even if JGB/UST inputs are unchanged. -->
 <tr class="row-rfi">
-              <td>Rate Fragility Index (0&#8209;1)<span class="mds-dir bear">&#8593; higher = more systemic stress &middot; warn &#8805;0.30 &middot; alarm &#8805;0.55 &middot; bear-steepener bonus activates when 30Y &gt;5% &amp; spread &gt;100bps</span></td><td class="col-current">0.47</td><td>0.45</td><td>0.46</td><td>0.44</td><td>0.45</td><td>0.44</td><td>0.37</td><td>0.38</td><td>0.37</td><td>0.34</td><td>0.29</td><td class="col-divider">0.33</td><td>0.30</td><td>0.25</td><td>0.27</td><td>0.23</td><td>0.23</td><td>0.29</td><td>0.27</td><td>0.28</td><td>0.24</td><td>0.25</td><td>0.24</td><td>0.28</td>
+              <td>Rate Fragility Index (0&#8209;1)<span class="mds-dir bear">&#8593; higher = more systemic stress &middot; warn &#8805;0.30 &middot; alarm &#8805;0.55 &middot; bear-steepener bonus activates when 30Y &gt;5% &amp; spread &gt;100bps</span></td><td class="col-current">0.47</td><td>0.45</td><td>0.46</td><td>0.45</td><td>0.45</td><td>0.44</td><td>0.37</td><td>0.38</td><td>0.37</td><td>0.34</td><td>0.29</td><td class="col-divider">0.33</td><td>0.30</td><td>0.25</td><td>0.27</td><td>0.23</td><td>0.23</td><td>0.29</td><td>0.27</td><td>0.28</td><td>0.24</td><td>0.25</td><td>0.24</td><td>0.28</td>
             </tr>
                         <!-- METRIC: USD/JPY
               Source : Federal Reserve H.10 Foreign Exchange Rates — federalreserve.gov/releases/h10
@@ -3101,7 +3101,7 @@
               Dir    : ↑ rising = tighter monetary policy = headwind for silver. warn ≥4.50%. alarm ≥5.00%.
               Notes  : Always report UPPER BOUND of target range. Do NOT use EFFR (effective rate, typically 5–10bps lower).
                        Current: 4.25% (hiked +25bps Dec 9, 2026 FOMC — unanimous 12-0; prior hike Sep 16–17 to 4.00%). SEP Dec 2026 median: 4.6% end-2027. Next FOMC Jan 26–27 2027.
-                       Dot-plot median after Sep hike: one more hike this year → ~4.25% by year-end 2026.
+                       Dot-plot median after Sep hike (one more hike → ~4.25% by year-end 2026) was realised Dec 9. Dec SEP median: 4.1 (2026) / 4.6 (2027) / 4.1 (2028), longer run 3.4.
                        KNOWN ANCHORS: Jan 2025 = 4.50 | Jan 2026 = 3.75 (3 cuts: May/Sep 25, Jan 26) | Sep 2026 = 4.00 (Sep 17 hike).
                        NEVER extrapolate between meetings — rate is a step function, not a ramp. -->
 <tr class="row-fx">
@@ -3172,7 +3172,7 @@
               Notes  : Always derived; never look up externally. Inherits ~ from Shanghai inputs. -->
 <tr class="row-prem">
               <td>Silver net premium (%)<span class="mds-dir bull">↑ above 0% = demand above VAT floor</span></td>
-              <td class="col-current">~12%</td><td>~13%</td><td>~5%</td><td>~0%</td><td>~0%</td><td>~5%</td><td>~5%</td><td>~5%</td><td>~5%</td><td>~5%</td><td>~5%</td><td class="col-divider">~5%</td>
+              <td class="col-current">~&#8722;1%</td><td>~0%</td><td>~5%</td><td>~0%</td><td>~0%</td><td>~5%</td><td>~5%</td><td>~5%</td><td>~5%</td><td>~5%</td><td>~5%</td><td class="col-divider">~5%</td>
               <td>~10%</td><td>~5%</td><td>~3%</td><td>~2%</td><td>~2%</td><td>~2%</td><td>~2%</td><td>~2%</td><td>~2%</td><td>~2%</td><td>~2%</td><td>~2%</td>
             </tr>
                         <!-- METRIC: Silver backwardation
@@ -3182,12 +3182,12 @@
                        Classes: sig-stress for "yes", sig-mild for "mild", sig-none for "—".
               Dir    : backwardation = near-term physical scarcity (spot bid above future supply).
                        "yes" = strong (>15¢); "mild" = slight (1–15¢); "—" = normal contango.
-              Notes  : Sustained backwardation began Oct 2025 — now 12+ months. Historically unprecedented duration.
+              Notes  : Sustained backwardation ran Oct 2025 – Nov 2026 (~14 months, historically unprecedented); ended Dec 2026 — spot–3M +30¢ contango (Dec 17).
                        If CME settlement data unavailable, check DS tab Spot–3M structure row for the current ¢/oz figure. -->
 <tr class="row-sig">
               <td>Silver backwardation<span class="mds-dir bull">↑ present = near-term physical scarcity</span></td>
               <td class="col-current"><span class="sig-none">—</span></td><td><span class="sig-mild">mild</span></td><td><span class="sig-mild">mild</span></td><td><span class="sig-mild">mild</span></td><td><span class="sig-mild">mild</span></td><td><span class="sig-mild">mild</span></td><td><span class="sig-mild">mild</span></td><td><span class="sig-stress">yes</span></td><td><span class="sig-stress">yes</span></td><td><span class="sig-stress">yes</span></td><td><span class="sig-stress">yes</span></td><td class="col-divider"><span class="sig-stress">yes</span></td>
-              <td><span class="sig-stress">yes</span></td><td><span class="sig-mild">mild</span></td><td><span class="sig-mild">mild</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td>
+              <td><span class="sig-mild">mild</span></td><td><span class="sig-mild">mild</span></td><td><span class="sig-mild">mild</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td><td><span class="sig-none">—</span></td>
             </tr>
                         <!-- METRIC: Gold net premium (%)
               Source : CALCULATED — ((Gold Shanghai − Gold COMEX) ÷ Gold COMEX) × 100.
@@ -3247,7 +3247,7 @@
               Format : $/bbl, round to nearest integer. No ~ if from CME settlement.
               Dir    : ↑ higher = India forex pressure → rupee weakens → import duty hike risk → silver import suppression.
                        Also raises inflation expectations → complicates Fed pivot timing.
-              Notes  : Sep 2026: WTI at $100 due to US Hormuz strike Sep 1 and Iran retaliation. High oil amplifies both
+              Notes  : Oct 2026 peak ~$101 after the Sep 1 US Hormuz strike and Iran retaliation; Nov −21%; Dec 22 ~78 EIA spot (Dec 15) / ~84 front-month. Dec cell is EIA spot (latest official), not a CME settle. High oil amplifies both
                        inflation (hike risk) and India duty pressure simultaneously. -->
 <tr class="row-fx">
               <td>WTI Crude ($/bbl)<span class="mds-dir bear">↑ higher = India forex pressure → duty hike risk</span></td>
@@ -3301,7 +3301,7 @@
               Dir    : ↓ lower = silver outperforming gold = late bull-market phase (silver catches up to gold's move).
                        ↑ higher = silver lagging = early-phase or risk-off (gold safe-haven, silver not yet bid).
               Notes  : Exit signal for thesis: ratio compressing toward 40–45x. Historical range: 15x (1980 peak) to 127x (Mar 2020 panic).
-                       Current Sep 26: ~70x. Peak Apr 2025 tariff panic: ~107x. -->
+                       Current Dec 22 2026: ~87x. Peak Apr 2025 tariff panic: ~107x. -->
 <tr class="row-prem">
               <td>Gold / Silver ratio<span class="mds-dir bear">↓ lower = silver outperforming → thesis compressing</span></td>
               <td class="col-current">~87</td><td>~85</td><td>~78</td><td>~68</td><td>~66</td><td>~69</td><td>~67</td><td>~61</td><td>~55</td><td>~57</td><td>~56</td><td class="col-divider">~52</td>
@@ -3329,7 +3329,7 @@
               Format : $bn, round to 1 decimal. No ~ if from RBI WSS for confirmed weekly date.
               Dir    : ↓ lower = more RBI pressure to restrict silver imports (BOP/rupee defence).
                        ↑ higher (record) = less urgency for import restriction; duty reversal pressure shifts from BOP to political.
-              Notes  : Week ended Sep 18 2026: $765.9bn (per RBI WSS published Sep 25; down $14.9bn from Sep 11 $780.8bn and $785.7bn prior record, as RBI defended rupee post-FOMC hike). At ~$766bn, BOP pressure is rising but still far from constraint levels. Duty-reversal trigger remains political/fiscal. Publication lag: ~1 week. -->
+              Notes  : Week ended Dec 11 2026: $702.0bn (Dec 4 $698.6bn); ~$84bn below the Sep record $785.7bn as RBI defended the rupee and hiked repo to 6.00% (Dec 4). BOP pressure elevated (record Nov trade deficit $49.6bn) but reserves still ~10 months of import cover. Duty-reversal trigger remains political/fiscal. Publication lag: ~1 week. -->
 <tr class="row-india">
               <td>India FX Reserves ($bn)<span class="mds-dir bull">↓ lower = duty hike / import curb pressure</span></td>
               <td class="col-current">702.0</td><td>699.4</td><td>721.0</td><td>765.9</td><td>~693</td><td>693</td><td>~668</td><td>~560</td><td>~590</td><td>~620</td><td>~635</td><td class="col-divider">701</td>
@@ -3402,7 +3402,7 @@
               Format : Basis points (bps), round to nearest integer. No ~ if from FRED for reference date.
               Dir    : OK <300bps. Watch 300–400bps. Warning 400–600bps. Alarm 600–900bps. Crisis >900bps.
                        Crisis anchored to COVID peak (~877bps intraday; 1087 intraday spike). SVB 2023 peaked ~530bps — stayed below alarm.
-                       Currently ~270bps = very tight (no stress in liquid HY market).
+                       Dec 21 2026: 357bps (Watch; peak 391bps Dec 15).
               Notes  : HY OAS and LSTA distress ratio diverging = stress concentrating in private/illiquid credit.
                        Apr 2025 tariff panic spike: 461bps (briefly warn-level). Watch for sustained move above 300bps. -->
 <tr class="row-pc">
@@ -3444,11 +3444,11 @@
                        AUM weight calibration: recalculate weights annually from latest 10-K AUM figures.
                        Series baseline (Jan 2025): ~2.0% based on industry weighted avg (revised Sep 2026 from
                        prior ~1.2% which had been understated by relying on ARCC-only approximation).
-                       Current Sep 26 estimate: ~3.7% = alarm territory.
+                       Q3 2026 final (Nov 2026 filings): ~3.6% = alarm territory; carried Oct–Dec; next update Q4 10-Ks (Feb 2027).
                        Nov 16 2026 Q3 check (Sep 30 quarter, at cost, from press releases/secondary summaries): ARCC 2.4% | FSK 6.4% (from 7.1%; Medallia restructured off non-accrual) | OBDC 2.9% (from 2.8%) | GBDC NOT YET REPORTED (FY Q4 due Nov 17; Jun 30 was 1.9% at fair value, cost not found; ~2.5% assumed) → weighted ~3.5% = still alarm (3–5%), slightly better than ~3.7%. Replace the GBDC assumption after Nov 17 and verify the others against the 10-Qs on EDGAR. -->
 <tr class="row-pc">
               <td>Private-credit non-accruals (% of portfolio at cost)<span class="mds-dir bear">↑ OK <2%; Warning 2–3%; Alarm 3–5%; Crisis >5%</span></td>
-              <td class="col-current"><span class="pc-stress">~3.6</span></td><td><span class="pc-stress">~3.6</span></td><td><span class="pc-stress">~3.7</span></td><td><span class="pc-stress">~3.7</span></td><td><span class="pc-stress">~3.6</span></td><td><span class="pc-stress">~3.5</span></td><td><span class="pc-stress">~3.3</span></td><td><span class="pc-stress">~3.2</span></td><td><span class="pc-stress">~3.1</span></td><td><span class="pc-stress">~3.0</span></td><td><span class="pc-warn">~2.9</span></td><td class="col-divider"><span class="pc-warn">~2.9</span></td>
+              <td class="col-current"><span class="pc-stress">~3.6</span></td><td><span class="pc-stress">~3.6</span></td><td><span class="pc-stress">~3.6</span></td><td><span class="pc-stress">~3.6</span></td><td><span class="pc-stress">~3.6</span></td><td><span class="pc-stress">~3.6</span></td><td><span class="pc-stress">~3.3</span></td><td><span class="pc-stress">~3.2</span></td><td><span class="pc-stress">~3.1</span></td><td><span class="pc-stress">~3.0</span></td><td><span class="pc-warn">~2.9</span></td><td class="col-divider"><span class="pc-warn">~2.9</span></td>
               <td><span class="pc-warn">~2.8</span></td><td><span class="pc-warn">~2.7</span></td><td><span class="pc-warn">~2.6</span></td><td><span class="pc-warn">~2.5</span></td><td><span class="pc-warn">~2.4</span></td><td><span class="pc-warn">~2.3</span></td><td><span class="pc-warn">~2.3</span></td><td><span class="pc-warn">~2.2</span></td><td><span class="pc-warn">~2.1</span></td><td><span class="pc-warn">~2.1</span></td><td><span class="pc-warn">~2.0</span></td><td><span class="pc-warn">~2.0</span></td>
             </tr>
                         <!-- METRIC: Leveraged-loan dual-track default rate (%, T12M)
@@ -3467,7 +3467,7 @@
                        (3) Fitch all-inclusive — broadest LME definition (2025: ~6% — NOT what this table tracks).
               Notes  : The gap between payment-only (0.87%) and dual-track (2.87%) represents the scale of
                        "quiet restructuring" activity — itself a stress signal even as headline defaults stay low.
-                       Peaked at ~4.2% in late 2025; declining through 2026. -->
+                       Peaked at ~4.2% in late 2025; declined to ~2.9% by Aug 2026, then turned up: Nov 2026 2.96% (PitchBook, snippet). -->
 <tr class="row-pc">
               <td>Leveraged-loan dual-track default rate (%, T12M)<span class="mds-dir bear">↑ OK <3%; Watch 3–4.5%; Warning 4.5–6%; Alarm 6–10%; Crisis >10%. PitchBook LCD dual-track. Payment-only Aug 26: 0.87%; dual-track Aug 26: ~2.87%. Declined from 2025 peak ~4.2%.</span></td>
               <td class="col-current"><span class="pc-watch">~3.0</span></td><td><span class="pc-watch">~3.0</span></td><td>~2.9</td><td>~2.9</td><td>~2.9</td><td><span class="pc-watch">~3.0</span></td><td><span class="pc-watch">~3.2</span></td><td><span class="pc-watch">~3.3</span></td><td><span class="pc-watch">~3.5</span></td><td><span class="pc-watch">~3.7</span></td><td><span class="pc-watch">~3.8</span></td><td class="col-divider"><span class="pc-watch">~3.9</span></td>
@@ -3482,7 +3482,7 @@
               stress is concentrating in specific sectors/rating tiers beneath a calm-looking average.
               Notes  : Distinct from: (1) LSTA distress ratio (loan-based, <80¢); (2) HY OAS (index average).
                        This captures only the most severely stressed tail of the HY market.
-                       Apr 2025 tariff shock pushed this briefly to ~8.5% (warn-level). Currently ~5.3%.
+                       Apr 2025 tariff shock pushed this briefly to ~8.5% (warn-level). Dec 2026 ~5.4% (carried).
                        Rising HY distress ratio alongside elevated LSTA distress ratio = private credit stress transmitting
                        to public markets. Read M7 and M3 together — divergence is the actionable signal. -->
 <tr class="row-pc">
@@ -3498,7 +3498,7 @@
                        Calibration: 2002 telecom trough 86.90¢; COVID trough 76.23¢; GFC trough 60.33¢. Normal range 96–98¢.
                        Original alarm (<93¢) sat above the 2002 trough — too sensitive. Revised to match actual historical crises.
               Notes  : This is a broad market-health indicator for leveraged loans as an asset class.
-                       The Apr 2025 tariff panic pushed this down to ~96.5¢ — currently at the warn boundary.
+                       The Apr 2025 tariff panic pushed this down to ~96.5¢ — Dec 2026 ~96.4¢ (Watch, carried).
                        A sustained move below 95¢ would signal systemic re-pricing of private credit risk. -->
 <tr class="row-pc">
               <td>Avg leveraged loan bid (cents on $)<span class="mds-dir bear">↓ OK ≥97¢; Watch 94–97¢; Warning 87–94¢; Alarm 76–87¢; Crisis <76¢</span></td>
@@ -3612,10 +3612,10 @@
         <div class="ust-stage-head">
           <div class="ust-sdot"></div>
           <div class="ust-stage-name">&#9312; Debt Structure</div>
-          <div class="ust-badge">AMBER</div>
+          <div class="ust-badge">WATCH</div>
         </div>
         <div class="ust-mrow"><div class="ust-mdot ok"></div><div class="ust-mname">Bill share of debt</div><div class="ust-mval">23.4% (MSPD Nov 30)</div></div>
-        <div class="ust-mrow"><div class="ust-mdot warn"></div><div class="ust-mname">Maturing &#8804;12M</div><div class="ust-mval">~$9.5T</div></div>
+        <div class="ust-mrow"><div class="ust-mdot watch"></div><div class="ust-mname">Maturing &#8804;12M</div><div class="ust-mval">~$9.5T</div></div>
         <div class="ust-mrow"><div class="ust-mdot watch"></div><div class="ust-mname">Wt-avg maturity</div><div class="ust-mval">5.8 yr &#8595;</div></div>
       </div>
 
@@ -3643,7 +3643,7 @@
         </div>
         <div class="ust-mrow"><div class="ust-mdot ok"></div><div class="ust-mname">10Y bid-to-cover</div><div class="ust-mval">2.64&#215; (Dec 8; stopped through ~0.5bp; dealers 4.0%)</div></div>
         <div class="ust-mrow"><div class="ust-mdot ok"></div><div class="ust-mname">30Y bid-to-cover</div><div class="ust-mval">2.57&#215; (Dec 10; Nov 2.36)</div></div>
-        <div class="ust-mrow"><div class="ust-mdot watch"></div><div class="ust-mname">30Y tail</div><div class="ust-mval">~+1.1bp (Dec 10, trade press; largest since Jun)</div></div>
+        <div class="ust-mrow"><div class="ust-mdot watch"></div><div class="ust-mname">30Y tail</div><div class="ust-mval">~+1.1bp (Dec 10, trade press)</div></div>
         <div class="ust-mrow"><div class="ust-mdot ok"></div><div class="ust-mname">Dealer absorption</div><div class="ust-mval">8.1% (Dec 10; 20Y Dec 22 6.3%)</div></div>
       </div>
 
@@ -3678,7 +3678,7 @@
       <div class="ust-sarrow"></div>
     </div>
     <div class="ust-section-body">
-      <div class="ust-snote">Month-end or most-recent monthly auction values. 2026 columns highlighted. ~ = estimate. Thresholds: <span style="color:var(--color-error);font-weight:600">red = warning breached</span> &middot; <span style="color:var(--color-warning);font-weight:600">amber = watch zone</span>. Auction B/C and tail reflect the primary auction result for each month. Dealer absorption = primary dealer award as % of total issuance (30Y bond). Net interest/revenue is trailing 12-month federal data. Sources: TreasuryDirect, TBAC quarterly refunding statements, NY Fed SOFR, CBO Monthly Budget Review. <strong>Dec 2026 update (22 Dec, post-FOMC; TreasuryDirect, Fed, fiscaldata, ticdata, NY Fed &#8212; re-audited):</strong> <strong>FOMC Dec 9: +25bp to 4.00&#8211;4.25%, 12&#8211;0</strong>; SEP median 4.1 (2026) / 4.6 (2027) / 4.1 (2028), longer run 3.4; IORB 4.15%; next meeting Jan 26&#8211;27. <strong>30Y reopening (Dec 10, $22B):</strong> 5.300%, B/C 2.57 (Nov 2.36), indirect 70.8%, direct 21.1%, dealers 8.1%; tail ~+1.1bp vs WI 5.289 (Newsquawk; investinglive 1.4bp) &#8212; largest since June. <strong>20Y reopening (Dec 22, $13B):</strong> 5.440%, B/C 2.80, indirect 61.6%, direct 32.2%, dealers 6.3%. 10Y (Dec 8) stopped through WI by ~0.5bp (trade press). 2Y/5Y on Dec 28, 7Y on Dec 29. <strong>Buybacks:</strong> Dec 16 cash-management 1M&#8211;2Y $12.5B (full); <strong>Dec 17 5&#8211;7Y: $4.89B offered, $0.90B accepted of $4B max (thin)</strong>; Dec 22 10&#8211;20Y $6B (full); with Dec 8 20&#8211;30Y ($0.91B of $6B) two of six December operations drew thin offers; ~$38.8B accepted MTD. 3M CMT 4.45% vs SOFR 4.17% (Dec 21) &#8594; ~+28bp (watch; earlier readings used the 13-week coupon-equivalent, so not strictly like-for-like). MSPD Nov 30: bills $7,608.6B / marketable $32,497.9B = 23.4%; total public debt $40,906.0B (+$381.5B in Nov). <strong>TIC October:</strong> foreign holdings $9,326.0B; foreign official $3,700.7B; China $558.7B (new low); Japan $1,094.0B (+$30.9B, first rise after five falls); UK $944.9B. CBO (Dec 8, via CRFB/Thomson Reuters; PDF blocked): FY27 Oct&#8211;Nov deficit $588B (+$130B y/y); net interest +17% y/y. <strong>Earlier update (8 Dec, pre-FOMC; TreasuryDirect, NY Fed, DTS, fiscaldata):</strong> <strong>10Y reopening (Dec 8, $39B): strong</strong> &#8212; high yield 4.977%, B/C 2.64 (Nov 2.46), indirect 73.41% (Nov 61.2%), direct 22.59%, dealers 4.00%; tail not shown (requires when-issued yield, not an official series). 3Y (Dec 7, $58B): 4.819%, B/C 2.74, indirect 70.21%, dealers 7.90%. 30Y reopening ($22B) is Dec 10 &#8212; cells remain placeholders in this pre-FOMC snapshot. 3M bill 4.37% (13-wk coupon-equivalent) vs SOFR 3.91% &#8594; +46bps (warn), SOFR having eased from 4.02% on Dec 1 while bills price a Dec 9 hike. Net bill issuance Dec 1&#8211;7: issues $585.7B vs redemptions $592.8B &#8594; ~&#8722;$7B (paydown); TGA $885.7B Dec 7 (from $1,031.8B Dec 1). Buybacks: Dec 2 10&#8211;20Y $6B accepted (full); Dec 3 cash-management 1M&#8211;2Y $12.5B (full); <strong>Dec 8 20&#8211;30Y liquidity support: $15.97B offered, only $0.91B accepted of a $6B max</strong> &#8212; Treasury declined most long-end offers on price. Earlier (3 Dec) context: Late-Nov coupon auctions were soft at the margin: 20Y (Nov 18) 5.459%, B/C 2.63, dealers 13.1%; 5Y (Nov 24) B/C 2.37, tail +0.3bp; 7Y (Nov 25) B/C 2.43, tail +1.0bp (largest since May 2024). 3M bill 4.34% vs SOFR 3.99% &#8594; ~+35bps (warn), reflecting a fully priced Dec 9 hike. Net bill issuance ~+$227B in Nov (DTS cash basis, calculated). Buybacks: Nov total ~$12.0B accepted; the Nov 17 20&#8211;30Y operation ($4.55B offered vs $6B max, $1.18B accepted) and Nov 19 7&#8211;10Y ($254M of $4B) drew thin dealer offers. <strong>Correction:</strong> bill share was carried at ~27&#8211;28%; the official Monthly Statement of the Public Debt gives 22.4% (Sep) and 23.0% (Oct: bills $7,381.7B / marketable $32,150.2B). Sep&#8211;Oct are corrected; earlier months are unverified estimates and likely overstated. TIC (Sep, released Nov 18): foreign official holdings $3,674.7B (39.8% of foreign; ~11.5% of marketable); China $563.9B, lowest in 18+ years.</div>
+      <div class="ust-snote">Month-end or most-recent monthly auction values. 2026 columns highlighted. ~ = estimate. Thresholds: <span style="color:var(--color-error);font-weight:600">red = warning breached</span> &middot; <span style="color:var(--color-warning);font-weight:600">amber = watch zone</span>. Auction B/C and tail reflect the primary auction result for each month. Dealer absorption = primary dealer award as % of total issuance (30Y bond). Net interest/revenue is trailing 12-month federal data. Sources: TreasuryDirect, TBAC quarterly refunding statements, NY Fed SOFR, CBO Monthly Budget Review. <strong>Dec 2026 update (22 Dec, post-FOMC; TreasuryDirect, Fed, fiscaldata, ticdata, NY Fed &#8212; re-audited):</strong> <strong>FOMC Dec 9: +25bp to 4.00&#8211;4.25%, 12&#8211;0</strong>; SEP median 4.1 (2026) / 4.6 (2027) / 4.1 (2028), longer run 3.4; IORB 4.15%; next meeting Jan 26&#8211;27. <strong>30Y reopening (Dec 10, $22B):</strong> 5.300%, B/C 2.57 (Nov 2.36), indirect 70.8%, direct 21.1%, dealers 8.1%; tail ~+1.1bp vs WI 5.289 (Newsquawk; investinglive 1.4bp) (trade press). <strong>20Y reopening (Dec 22, $13B):</strong> 5.440%, B/C 2.80, indirect 61.6%, direct 32.2%, dealers 6.3%. 10Y (Dec 8) stopped through WI by ~0.5bp (trade press). 2Y/5Y on Dec 28, 7Y on Dec 29. <strong>Buybacks:</strong> Dec 16 cash-management 1M&#8211;2Y $12.5B (full); <strong>Dec 17 5&#8211;7Y: $4.89B offered, $0.90B accepted of $4B max (thin)</strong>; Dec 22 10&#8211;20Y $6B (full); with Dec 8 20&#8211;30Y ($15.97B offered but only $0.91B accepted of $6B, on price), two of six December operations had thin acceptance; ~$38.8B accepted MTD. 3M CMT 4.45% vs SOFR 4.17% (Dec 21) &#8594; ~+28bp (watch; earlier readings used the 13-week coupon-equivalent, so not strictly like-for-like). MSPD Nov 30: bills $7,608.6B / marketable $32,497.9B = 23.4%; total public debt $40,906.0B (+$381.5B in Nov). <em>Carried forward, not re-sourced this update:</em> debt maturing &#8804;12M, WAM and net interest/revenue (next MSPD/MTS refresh); Dec net bill issuance (~&#8722;7) covers Dec 1&ndash;7 only (DTS); Nov 3M&ndash;SOFR ~18 is an estimate. Colour classes on all historical columns were recomputed against the row thresholds (Dec 23 audit). <strong>TIC October:</strong> foreign holdings $9,326.0B; foreign official $3,700.7B; China $558.7B (new low); Japan $1,094.0B (+$30.9B, first rise after five falls); UK $944.9B. CBO (Dec 8, via CRFB/Thomson Reuters; PDF blocked): FY27 Oct&#8211;Nov deficit $588B (+$130B y/y); net interest +17% y/y. <strong>Earlier update (8 Dec, pre-FOMC; TreasuryDirect, NY Fed, DTS, fiscaldata):</strong> <strong>10Y reopening (Dec 8, $39B): strong</strong> &#8212; high yield 4.977%, B/C 2.64 (Nov 2.46), indirect 73.41% (Nov 61.2%), direct 22.59%, dealers 4.00%; tail not shown (requires when-issued yield, not an official series). 3Y (Dec 7, $58B): 4.819%, B/C 2.74, indirect 70.21%, dealers 7.90%. 30Y reopening ($22B) is Dec 10 &#8212; cells remain placeholders in this pre-FOMC snapshot. 3M bill 4.37% (13-wk coupon-equivalent) vs SOFR 3.91% &#8594; +46bps (warn), SOFR having eased from 4.02% on Dec 1 while bills price a Dec 9 hike. Net bill issuance Dec 1&#8211;7: issues $585.7B vs redemptions $592.8B &#8594; ~&#8722;$7B (paydown); TGA $885.7B Dec 7 (from $1,031.8B Dec 1). Buybacks: Dec 2 10&#8211;20Y $6B accepted (full); Dec 3 cash-management 1M&#8211;2Y $12.5B (full); <strong>Dec 8 20&#8211;30Y liquidity support: $15.97B offered, only $0.91B accepted of a $6B max</strong> &#8212; Treasury declined most long-end offers on price. Earlier (3 Dec) context: Late-Nov coupon auctions were soft at the margin: 20Y (Nov 18) 5.459%, B/C 2.63, dealers 13.1%; 5Y (Nov 24) B/C 2.37, tail +0.3bp; 7Y (Nov 25) B/C 2.43, tail +1.0bp (largest since May 2024). 3M bill 4.34% vs SOFR 3.99% &#8594; ~+35bps (warn), reflecting a fully priced Dec 9 hike. Net bill issuance ~+$227B in Nov (DTS cash basis, calculated). Buybacks: Nov total ~$12.0B accepted; the Nov 17 20&#8211;30Y operation ($4.55B offered vs $6B max, $1.18B accepted) and Nov 19 7&#8211;10Y ($254M of $4B) drew thin dealer offers. <strong>Correction:</strong> bill share was carried at ~27&#8211;28%; the official Monthly Statement of the Public Debt gives 22.4% (Sep) and 23.0% (Oct: bills $7,381.7B / marketable $32,150.2B). Sep&#8211;Oct are corrected; earlier months are unverified estimates and likely overstated. TIC (Sep, released Nov 18): foreign official holdings $3,674.7B (39.8% of foreign; ~11.5% of marketable); China $563.9B, lowest in 18+ years.</div>
       <div class="ust-table-wrap">
         <table class="ust-table">
           <thead>
@@ -3694,17 +3694,17 @@
             <tr>
               <td>Bill share &#8212; % of marketable debt<span class="ust-dir">&#8593; above 25% = watch &middot; above 28% = warn</span></td>
               <td class="col-current">~23.4</td><td>23.4</td><td>23.0</td><td>22.4</td><td class="watch-v">~27.5</td><td class="watch-v">~27.4</td><td class="watch-v">~27.6</td><td class="watch-v">~27.8</td><td class="watch-v">~27.2</td><td class="watch-v">~27.0</td><td class="watch-v">~27.5</td><td class="col-divider watch-v">~27.8</td>
-              <td>~27.5</td><td>~27.2</td><td>~27.0</td><td>~26.8</td><td>~27.0</td><td>~26.8</td><td>~26.5</td><td>~26.2</td><td>~26.0</td><td>~25.8</td><td>~25.5</td><td>~25.8</td>
+              <td class="watch-v">~27.5</td><td class="watch-v">~27.2</td><td class="watch-v">~27.0</td><td class="watch-v">~26.8</td><td class="watch-v">~27.0</td><td class="watch-v">~26.8</td><td class="watch-v">~26.5</td><td class="watch-v">~26.2</td><td class="watch-v">~26.0</td><td class="watch-v">~25.8</td><td class="watch-v">~25.5</td><td class="watch-v">~25.8</td>
             </tr>
             <tr>
               <td>Debt maturing &#8804;12M ($T)<span class="ust-dir">&#8593; above $8.5T = watch &middot; above $9.5T = warn</span></td>
-              <td class="col-current warn-v">~9.5</td><td class="warn-v">~9.5</td><td class="warn-v">~9.5</td><td class="warn-v">~9.5</td><td class="warn-v">~9.5</td><td class="watch-v">~9.4</td><td class="watch-v">~9.4</td><td class="watch-v">~9.3</td><td class="watch-v">~9.3</td><td class="watch-v">~9.2</td><td class="watch-v">~9.1</td><td class="col-divider watch-v">~9.1</td>
-              <td>~9.1</td><td>~9.0</td><td>~8.9</td><td>~8.8</td><td>~8.7</td><td>~8.7</td><td>~8.6</td><td>~8.5</td><td>~8.4</td><td>~8.4</td><td>~8.3</td><td>~8.2</td>
+              <td class="col-current watch-v">~9.5</td><td class="watch-v">~9.5</td><td class="watch-v">~9.5</td><td class="watch-v">~9.5</td><td class="watch-v">~9.5</td><td class="watch-v">~9.4</td><td class="watch-v">~9.4</td><td class="watch-v">~9.3</td><td class="watch-v">~9.3</td><td class="watch-v">~9.2</td><td class="watch-v">~9.1</td><td class="col-divider watch-v">~9.1</td>
+              <td class="watch-v">~9.1</td><td class="watch-v">~9.0</td><td class="watch-v">~8.9</td><td class="watch-v">~8.8</td><td class="watch-v">~8.7</td><td class="watch-v">~8.7</td><td class="watch-v">~8.6</td><td>~8.5</td><td>~8.4</td><td>~8.4</td><td>~8.3</td><td>~8.2</td>
             </tr>
             <tr>
               <td>Weighted-average maturity (yrs)<span class="ust-dir">&#8595; below 6.0yr = watch &middot; below 5.5yr = warn</span></td>
               <td class="col-current watch-v">~5.8</td><td class="watch-v">~5.8</td><td class="watch-v">~5.8</td><td class="watch-v">~5.8</td><td class="watch-v">~5.8</td><td class="watch-v">~5.8</td><td class="watch-v">~5.8</td><td class="watch-v">~5.8</td><td class="watch-v">~5.8</td><td class="watch-v">~5.8</td><td class="watch-v">~5.8</td><td class="col-divider watch-v">~5.8</td>
-              <td>~5.8</td><td>~5.9</td><td>~5.9</td><td>~5.9</td><td>~5.9</td><td>~5.9</td><td>~5.9</td><td>~5.9</td><td>~5.9</td><td>~5.9</td><td>~6.0</td><td>~6.0</td>
+              <td class="watch-v">~5.8</td><td class="watch-v">~5.9</td><td class="watch-v">~5.9</td><td class="watch-v">~5.9</td><td class="watch-v">~5.9</td><td class="watch-v">~5.9</td><td class="watch-v">~5.9</td><td class="watch-v">~5.9</td><td class="watch-v">~5.9</td><td class="watch-v">~5.9</td><td>~6.0</td><td>~6.0</td>
             </tr>
 
             <tr class="row-group"><td colspan="25">Funding Pressure</td></tr>
@@ -3715,13 +3715,13 @@
             </tr>
             <tr>
               <td>Net bill issuance ($bn, monthly)<span class="ust-dir">&#8593; above $150B sustained = watch &middot; above $250B = warn</span></td>
-              <td class="col-current">~&#8722;7</td><td class="watch-v">~+227</td><td class="watch-v">~+160</td><td class="watch-v">+145</td><td class="watch-v">+192</td><td class="watch-v">+148</td><td class="watch-v">+160</td><td class="watch-v">+172</td><td>+138</td><td>+102</td><td>+128</td><td class="col-divider watch-v">+152</td>
-              <td class="watch-v">+218</td><td class="watch-v">+191</td><td class="watch-v">+168</td><td>+132</td><td>+108</td><td>+140</td><td class="watch-v">+162</td><td class="watch-v">+198</td><td>+94</td><td>+118</td><td>+82</td><td>+180</td>
+              <td class="col-current">~&#8722;7</td><td class="watch-v">~+227</td><td class="watch-v">~+160</td><td>+145</td><td class="watch-v">+192</td><td>+148</td><td class="watch-v">+160</td><td class="watch-v">+172</td><td>+138</td><td>+102</td><td>+128</td><td class="col-divider watch-v">+152</td>
+              <td class="watch-v">+218</td><td class="watch-v">+191</td><td class="watch-v">+168</td><td>+132</td><td>+108</td><td>+140</td><td class="watch-v">+162</td><td class="watch-v">+198</td><td>+94</td><td>+118</td><td>+82</td><td class="watch-v">+180</td>
             </tr>
             <tr>
               <td>3M T-bill vs SOFR (bps)<span class="ust-dir">&#8593; above 15bps = watch &middot; above 30bps = warn</span></td>
               <td class="col-current watch-v">~28</td><td class="watch-v">~18</td><td class="watch-v">~18</td><td class="watch-v">~17</td><td class="watch-v">~17</td><td class="watch-v">~16</td><td class="watch-v">~17</td><td class="watch-v">~18</td><td class="watch-v">~17</td><td class="watch-v">~16</td><td class="watch-v">~17</td><td class="col-divider watch-v">~16</td>
-              <td class="watch-v">~16</td><td class="watch-v">~15</td><td>~14</td><td>~13</td><td>~14</td><td>~13</td><td>~13</td><td>~12</td><td>~11</td><td>~10</td><td>~10</td><td>~12</td>
+              <td class="watch-v">~16</td><td>~15</td><td>~14</td><td>~13</td><td>~14</td><td>~13</td><td>~13</td><td>~12</td><td>~11</td><td>~10</td><td>~10</td><td>~12</td>
             </tr>
 
             <tr class="row-group"><td colspan="25">Auction Stress &#8212; 10-Year</td></tr>
@@ -3739,17 +3739,17 @@
             <tr class="row-group"><td colspan="25">Auction Stress &#8212; 30-Year</td></tr>
             <tr>
               <td>30Y bid-to-cover (x)<span class="ust-dir">&#8595; below 2.40x = watch &middot; below 2.20x = warn</span></td>
-              <td class="col-current">2.57</td><td class="watch-v">2.36</td><td>2.54</td><td class="watch-v">2.39</td><td class="watch-v">~2.41</td><td class="watch-v">~2.37</td><td class="watch-v">~2.40</td><td>~2.43</td><td>~2.48</td><td>~2.42</td><td>~2.45</td><td class="col-divider">~2.47</td>
-              <td>~2.43</td><td>~2.39</td><td>~2.41</td><td>~2.44</td><td>~2.52</td><td>~2.46</td><td>~2.48</td><td>~2.40</td><td>~2.44</td><td>~2.38</td><td>~2.42</td><td>~2.45</td>
+              <td class="col-current">2.57</td><td class="watch-v">2.36</td><td>2.54</td><td class="watch-v">2.39</td><td>~2.41</td><td class="watch-v">~2.37</td><td>~2.40</td><td>~2.43</td><td>~2.48</td><td>~2.42</td><td>~2.45</td><td class="col-divider">~2.47</td>
+              <td>~2.43</td><td class="watch-v">~2.39</td><td>~2.41</td><td>~2.44</td><td>~2.52</td><td>~2.46</td><td>~2.48</td><td>~2.40</td><td>~2.44</td><td class="watch-v">~2.38</td><td>~2.42</td><td>~2.45</td>
             </tr>
             <tr>
               <td>30Y tail (bps, +ve = weak demand)<span class="ust-dir">&#8593; above +1.0bps = watch &middot; above +2.0bps = warn</span></td>
-              <td class="col-current watch-v">~+1.1</td><td>+0.4</td><td>~+0.8</td><td class="watch-v">+1.5</td><td class="watch-v">+1.4</td><td class="watch-v">+1.3</td><td class="watch-v">+1.1</td><td class="watch-v">+1.2</td><td class="watch-v">+1.0</td><td class="watch-v">+1.1</td><td>+0.8</td><td class="col-divider watch-v">+1.0</td>
-              <td>+0.9</td><td class="watch-v">+1.2</td><td>+1.0</td><td>+0.8</td><td>+0.4</td><td>+0.7</td><td>+0.5</td><td>+0.9</td><td>+0.7</td><td>+1.1</td><td>+0.5</td><td>+0.8</td>
+              <td class="col-current watch-v">~+1.1</td><td>+0.4</td><td>~+0.8</td><td class="watch-v">+1.5</td><td class="watch-v">+1.4</td><td class="watch-v">+1.3</td><td class="watch-v">+1.1</td><td class="watch-v">+1.2</td><td>+1.0</td><td class="watch-v">+1.1</td><td>+0.8</td><td class="col-divider">+1.0</td>
+              <td>+0.9</td><td class="watch-v">+1.2</td><td>+1.0</td><td>+0.8</td><td>+0.4</td><td>+0.7</td><td>+0.5</td><td>+0.9</td><td>+0.7</td><td class="watch-v">+1.1</td><td>+0.5</td><td>+0.8</td>
             </tr>
             <tr>
               <td>30Y primary dealer absorption (%)<span class="ust-dir">&#8593; above 12% = watch &middot; above 15% = warn</span></td>
-              <td class="col-current">8.1</td><td>11.4</td><td>6.8</td><td class="watch-v">11.5</td><td class="watch-v">~11.5</td><td>~11.2</td><td>~10.9</td><td>~11.0</td><td>~10.4</td><td>~10.8</td><td>~10.2</td><td class="col-divider">~10.5</td>
+              <td class="col-current">8.1</td><td>11.4</td><td>6.8</td><td>11.5</td><td>~11.5</td><td>~11.2</td><td>~10.9</td><td>~11.0</td><td>~10.4</td><td>~10.8</td><td>~10.2</td><td class="col-divider">~10.5</td>
               <td>~10.4</td><td>~11.0</td><td>~10.6</td><td>~10.3</td><td>~9.4</td><td>~10.1</td><td>~9.7</td><td>~10.5</td><td>~9.8</td><td>~10.8</td><td>~10.2</td><td>~9.5</td>
             </tr>
 
@@ -5057,10 +5057,10 @@
             <tr><td><strong>Formula</strong></td><td><strong>RFI = −0.6816 + 0.0549 × JGB_10Y + 0.1852 × UST_30Y + bear-steepener bonus (if active)</strong></td></tr>
             <tr><td>JGB 10Y (weight 0.0549)</td><td>Per 1% yield. Captures carry-trade unwind risk. Rising JGB yields make yen assets more attractive, triggering repatriation and broad de-risking that pressures silver.</td></tr>
             <tr><td>UST 30Y (weight 0.1852)</td><td>Per 1% yield. The dominant driver. Captures long-end fiscal stress: rising 30Y yield signals deteriorating Treasury demand, bear-steepener dynamics, and compounding debt-service costs.</td></tr>
-            <tr><td>Bear-steepener bonus</td><td>Fires only when UST 30Y &gt; 5.0% AND (UST 30Y − UST 10Y) &gt; 100 bps simultaneously. Has never fired in the data history through Oct 2026. Estimated magnitude +0.04 to +0.06. As of Oct 2026: 30Y = ~5.60% ✓, 30Y−10Y = ~36 bps ✗. Bonus inactive.</td></tr>
+            <tr><td>Bear-steepener bonus</td><td>Fires only when UST 30Y &gt; 5.0% AND (UST 30Y − UST 10Y) &gt; 100 bps simultaneously. Has never fired in the data history through Dec 2026. Estimated magnitude +0.04 to +0.06. As of 22 Dec 2026: 30Y = 5.41% ✓, 30Y−10Y = 39 bps ✗. Bonus inactive.</td></tr>
             <tr><td>Thresholds</td><td>Green &lt; 0.30 (low stress) &nbsp;|&nbsp; Amber ≥ 0.30 (warning) &nbsp;|&nbsp; Red ≥ 0.55 (alarm)</td></tr>
             <tr><td>Update method</td><td>Fetch JGB 10Y and UST 30Y month-end closes. Apply formula. Add bonus if both conditions fire. Round to 2 decimal places. Sources: Fed H.15 (federalreserve.gov/releases/h15), FRED DGS30 (fred.stlouisfed.org/series/dgs30), BOJ Statistics (boj.or.jp/en/statistics).</td></tr>
-            <tr><td>Sep 2026 worked example</td><td>JGB 10Y = 2.95%, UST 30Y = 5.30% (Sep 22 2026 close, Fed H.15 / Trading Economics) → RFI = −0.6816 + (0.0549 × 2.95) + (0.1852 × 5.30) = −0.6816 + 0.1620 + 0.9816 = 0.4620 → <strong>0.46</strong></td></tr>
+            <tr><td>Dec 2026 worked example</td><td>JGB 10Y = 2.754% (MOF), UST 30Y = 5.41% (Treasury.gov), 22 Dec 2026 → RFI = −0.6816 + (0.0549 × 2.754) + (0.1852 × 5.41) = −0.6816 + 0.1512 + 1.0019 = 0.4715 → <strong>0.47</strong></td></tr>
           </tbody>
         </table>
       </div>
@@ -5102,7 +5102,7 @@
           <thead><tr><th>Signal</th><th>Definition</th></tr></thead>
           <tbody>
             <tr><td>Silver net premium (%)</td><td>Observed SGE-COMEX spread minus the 13% VAT structural baseline. Values above 0% mean the market is paying above what VAT alone explains — a genuine physical demand signal. Currently ~0%, meaning no excess demand premium.</td></tr>
-            <tr><td>Silver backwardation</td><td>Near-term futures trading below spot. "yes" = confirmed inversion (&gt;−15¢/oz spot–3M); "mild" = partial inversion (−1 to −15¢/oz); "—" = normal contango. Backwardation onset Oct 2025 (−8¢, mild); deepened to −22¢ (Mar 2026, strongest); eased to −8¢ (Sep 2026, mild). Persistent now for 12 months — a historically unprecedented duration. Aligns with DS tab Spot–3M structure row.</td></tr>
+            <tr><td>Silver backwardation</td><td>Near-term futures trading below spot. "yes" = confirmed inversion (&gt;−15¢/oz spot–3M); "mild" = partial inversion (−1 to −15¢/oz); "—" = normal contango. Backwardation onset Oct 2025 (−8¢, mild); deepened to −22¢ (Mar 2026, strongest); eased to −8¢ (Sep 2026, mild); ended Dec 2026 (spot–3M +30¢ contango, Dec 17) after ~14 months — a historically unprecedented duration. Aligns with DS tab Spot–3M structure row.</td></tr>
             <tr><td>Gold net premium / backwardation</td><td>Same methodology. Gold net premium baseline ~0.3%. Gold backwardation is rarer; confirmed mild Nov 2025–Jan 2026 only.</td></tr>
           </tbody>
         </table>
@@ -5115,7 +5115,7 @@
           <thead><tr><th>Metric</th><th>Notes</th></tr></thead>
           <tbody>
             <tr><td>COMEX Registered (moz)</td><td>Deliverable (warranted) metal only — not total vaulted stocks. The relevant number for futures settlement pressure. Source: CME Group warehouse reports via The Vault Report / SchiffGold. Confirmed anchors: Oct 2025 peak 167.7 moz, Dec 2025 128.2 moz, Apr 2026 low 76.88 moz, Aug 5 2026 recovery ~99.79 moz.</td></tr>
-            <tr><td>SHFE Silver (moz)</td><td>Shanghai Futures Exchange silver warehouse stocks, converted from tonnes at 32.15 oz/kg. Declining trend from 80 moz (Jan 2025) to ~27.9 moz (current) reflects sustained Chinese industrial drawdown.</td></tr>
+            <tr><td>SHFE Silver (moz)</td><td>Shanghai Futures Exchange silver warehouse stocks, converted from tonnes at 32.15 oz/kg. Declining trend from 80 moz (Jan 2025) to ~27.9 moz (Jul 2026) on the old incomplete dataset; re-based Sep 2026 (1,407t = 45.3 moz), ~41.1 moz on Nov 19 (1,277t).</td></tr>
           </tbody>
         </table>
       </div>
@@ -5126,8 +5126,8 @@
         <table class="mds-ref-table">
           <thead><tr><th>Metric</th><th>Notes</th></tr></thead>
           <tbody>
-            <tr><td>US M2 ($tn)</td><td>Federal Reserve M2 money supply, seasonally adjusted. Confirmed: Oct 2025 $22.21tn, Dec 2025 $22.41tn, Jan 2026 $22.44tn, Feb 2026 $22.67tn (ATH), Jun 2026 $23.16tn. Source: Trading Economics / FRED M2SL.</td></tr>
-            <tr><td>Gold / Silver ratio</td><td>COMEX gold price divided by COMEX silver price. Confirmed anchors: Dec 31 2024 = 90.3x, Apr 7 2025 tariff peak = 107.8x (Barchart), Oct 1 2025 = 82x, Nov 2025 = 80–83x (USAGOLD), Dec 2025 = ~50x (gold $3,920 / silver $79), Jan 2026 monthly avg = ~52x, Aug 2026 = ~69x. Exit signal for thesis: ratio compressing toward 40–45x.</td></tr>
+            <tr><td>US M2 ($tn)</td><td>Federal Reserve M2 money supply, seasonally adjusted. Confirmed: Oct 2025 $22.21tn, Dec 2025 $22.41tn, Jan 2026 $22.44tn, Feb 2026 $22.67tn, Jun 2026 $23.16tn, Oct 2026 $23.53tn, Nov 2026 $23.62tn (ATH; Fed H.6, Dec 22). Source: Trading Economics / FRED M2SL.</td></tr>
+            <tr><td>Gold / Silver ratio</td><td>COMEX gold price divided by COMEX silver price. Confirmed anchors: Dec 31 2024 = 90.3x, Apr 7 2025 tariff peak = 107.8x (Barchart), Oct 1 2025 = 82x, Nov 2025 = 80–83x (USAGOLD), Dec 2025 = ~50x (gold $3,920 / silver $79), Jan 2026 monthly avg = ~52x, Aug 2026 = ~66x, Nov 30 2026 = ~85x, Dec 22 2026 = ~87x. Exit signal for thesis: ratio compressing toward 40–45x.</td></tr>
           </tbody>
         </table>
       </div>
@@ -5138,8 +5138,8 @@
         <table class="mds-ref-table">
           <thead><tr><th>Metric</th><th>Notes</th></tr></thead>
           <tbody>
-            <tr><td>USD/INR</td><td>Spot rate. A weaker rupee (higher number) increases the landed cost of silver imports, amplifying the effect of any global price move on domestic prices. The Hormuz oil shock drove the rupee to a record low of ~96 in Jun 2026 before recovering. INR weakness directly caused the May 2026 import duty hike.</td></tr>
-            <tr><td>India FX Reserves ($bn)</td><td>RBI total reserves (FCA + gold + SDR + IMF tranche). Confirmed: Jan 2025 $625.9bn, Jul 2025 $698.2bn, Sep 2025 ATH $704.9bn, Dec 2025 $640bn, Jan 2026 $701.4bn, Jul 31 2026 $692.9bn. Source: RBI Weekly Statistical Supplement. The May–Jun 2026 trough of ~$560–568bn directly preceded and caused the May 13 import duty hike. Jun 26 2026 = $667.9bn total (CEIC $542.6bn figure represents FCA component only).</td></tr>
+            <tr><td>USD/INR</td><td>Spot rate. A weaker rupee (higher number) increases the landed cost of silver imports, amplifying the effect of any global price move on domestic prices. The Hormuz oil shock drove the rupee to ~95 in Jun 2026 and a record ~96 in Sep 2026 before recovering to ~92.3 (Dec 18). INR weakness directly caused the May 2026 import duty hike.</td></tr>
+            <tr><td>India FX Reserves ($bn)</td><td>RBI total reserves (FCA + gold + SDR + IMF tranche). Confirmed: Jan 2025 $625.9bn, Jul 2025 $698.2bn, Sep 2025 ATH $704.9bn, Dec 2025 $640bn, Jan 2026 $701.4bn, Jul 31 2026 $692.9bn. Source: RBI Weekly Statistical Supplement. The May 2026 trough of ~$560bn directly preceded and caused the May 13 import duty hike. Jun 26 2026 = $667.9bn total (CEIC $542.6bn figure represents FCA component only).</td></tr>
             <tr><td>MCX Silver (₹000/kg)</td><td>MCX front-month silver futures in ₹000 per kg. Calculated from COMEX price × 32.15 oz/kg × USD/INR × (1 + effective duty). Duty was 6% (BCD 5% + AIDC 1%) pre-May 13 2026; raised to 15% (BCD 10% + AIDC 5%) from May 13 2026 onward. Confirmed: Aug 12 2026 MCX Sep futures = ₹237,725/kg. Jan 2026 monthly avg ~₹285,000/kg (single-day ATH was ~₹366,000).</td></tr>
           </tbody>
         </table>
@@ -5148,33 +5148,33 @@
       <!-- Private Credit -->
       <div class="mds-ref-section">
         <h4>Private Credit Stress — Early Warning Indicators</h4>
-        <div class="mds-ref-note" style="margin-bottom:8px">Ten indicators across the private credit stress transmission chain. The first three (BDC P/NAV, LSTA distress ratio, HY OAS) lead formal nonaccrual disclosures by 1–3 quarters; the remaining seven deepen the signal. Watch for multiple indicators moving into warning territory simultaneously. Threshold colours in the table: <span style="color:#B45309;font-weight:700">amber = warning</span>, <span style="color:#DC2626;font-weight:700">red = alarm</span>.</div>
+        <div class="mds-ref-note" style="margin-bottom:8px">Eleven indicators across the private credit stress transmission chain (the table also tracks % of BDCs by AUM below 0.65x NAV). Thresholds below follow the 5-band calibration in the table row labels (Sep 21 2026). The first three (BDC P/NAV, LSTA distress ratio, HY OAS) lead formal nonaccrual disclosures by 1–3 quarters; the remaining eight deepen the signal. Watch for multiple indicators moving into warning territory simultaneously. Threshold colours in the table: <span style="color:#B45309;font-weight:700">amber = warning</span>, <span style="color:#DC2626;font-weight:700">red = alarm</span>.</div>
         <table class="mds-ref-table">
           <thead><tr><th>Metric</th><th>Thresholds</th><th>Notes &amp; confirmed anchors</th></tr></thead>
           <tbody>
             <tr>
               <td>BDC sector Price/NAV (x)</td>
-              <td>Normal ~0.97–1.05x<br>Warn &lt;0.85x<br>Alarm &lt;0.80x</td>
+              <td>OK ≥0.88x<br>Watch 0.78–0.88x<br>Warning 0.70–0.78x<br>Alarm &lt;0.70x</td>
               <td>MVIS US BDC Index P/B ratio. When BDC shares trade at large discounts to reported NAV, the market is pricing in losses not yet visible in quarterly filings. Confirmed: Feb 27 2026 = 0.83x (VanEck). Apr 2026 trough ~0.78x — widest since COVID. Sources: VanEck MVIS BDC Index, OHA, Mercer Capital, Octus, CovenantLite.</td>
             </tr>
             <tr>
               <td>LSTA distress ratio (% loans &lt;80¢)</td>
-              <td>Normal &lt;3%<br>Warn &gt;5%<br>Alarm &gt;7%</td>
+              <td>OK &lt;3.5%<br>Watch 3.5–5%<br>Warning 5–10%<br>Alarm 10–18%<br>Crisis &gt;18%</td>
               <td>Share of Morningstar LSTA US Leveraged Loan Index trading below 80 cents on the dollar. Confirmed monthly anchors: May 2025 = 3.23%, Jul 2025 = 2.83% (3-year low), Sep 2025 = 2.59% (cycle trough), Dec 2025 = 4.34%, Feb 2026 = 6.4% (highest since May 2023), Mar 2026 = 7.23% (cycle peak, highest since Dec 2022), Apr 2026 = 6.83%, May 2026 = 6.53%, Jun 2026 = 6.87%, Jul 2026 = 6.89%, Aug 2026 = 6.50% (eased 39bps from Jul). ~45% of distressed debt is software-sector. Source: PitchBook LCD monthly default reports.</td>
             </tr>
             <tr>
               <td>HY OAS — ICE BofA (bps)</td>
-              <td>Normal &lt;350bps<br>Warn &gt;400bps<br>Alarm &gt;600bps</td>
-              <td>ICE BofA US High Yield Index option-adjusted spread (FRED: BAMLH0A0HYM2). Real-time public market view on speculative-grade credit risk — the same borrowers private credit lends to. Leads BDC non-accrual disclosures. Confirmed: Jan 2025 = 259bps (cycle low), Apr 2025 = 461bps (tariff shock — only alarm breach in this window), Dec 2025 = 275bps, Jul 27 2026 = 281bps, Aug 12 2026 = 271bps. Note: current HY OAS near cycle lows while LSTA distress ratio is elevated — this divergence signals private credit stress not yet priced into broad HY. Sources: govspending.org, Convex Trade (FRED BAMLH0A0HYM2).</td>
+              <td>OK &lt;300bps<br>Watch 300–400<br>Warning 400–600<br>Alarm 600–900<br>Crisis &gt;900</td>
+              <td>ICE BofA US High Yield Index option-adjusted spread (FRED: BAMLH0A0HYM2). Real-time public market view on speculative-grade credit risk — the same borrowers private credit lends to. Leads BDC non-accrual disclosures. Confirmed: Jan 2025 = 259bps (cycle low), Apr 2025 = 461bps (tariff shock — only alarm breach in this window), Dec 2025 = 275bps, Jul 27 2026 = 281bps, Aug 12 2026 = 271bps. Dec 15 2026 = 391bps (Dec peak), Dec 21 2026 = 357bps. Note: HY OAS (Watch band) remains far below the LSTA distress ratio's signal — this divergence signals private credit stress not yet priced into broad HY. Sources: govspending.org, Convex Trade (FRED BAMLH0A0HYM2).</td>
             </tr>
             <tr>
               <td>Private-credit non-accruals (% of portfolio at cost)</td>
-              <td>Normal &lt;2%<br>Warn &gt;2%<br>Alarm &gt;3%</td>
-              <td>Weighted-average non-accrual rate across publicly reporting BDCs (Ares Capital, Blue Owl BDC, FS KKR, Golub Capital, Prospect Capital, Sixth Street) as % of total debt portfolio at cost, from quarterly 10-Q filings. Non-accruals lag credit impairment by 1–2 quarters due to manager classification discretion. SERIES REVISION Sep 2026: starting level raised to ~2.0% (Jan 2025) from prior ~1.2% — prior series was understated because it approximated ARCC-only rates (~0.9%) rather than an industry-weighted average. FS KKR (second-largest BDC, ~25% of industry AUM) has run ~6–8% non-accruals at cost, pulling the weighted average well above ARCC-level figures. Revised series estimate: ARCC ~0.9% × 38% + FSK ~7.0% × 25% + OBDC ~0.6% × 24% + GBDC ~0.3% × 13% ≈ 2.0% (Jan 2025). Monthly values are interpolated between quarterly steps — do not over-interpret month-to-month changes. Q2 2026 BDC 10-Qs filed ~Aug 2026; Q3 2026 filings (Oct–Nov 2026) provide the next confirmation. Sources: SEC EDGAR BDC 10-Q filings, Octus (formerly Reorg), PitchBook LCD BDC Monitor.</td>
+              <td>OK &lt;2%<br>Warning 2–3%<br>Alarm 3–5%<br>Crisis &gt;5%</td>
+              <td>Weighted-average non-accrual rate across publicly reporting BDCs (four-BDC weighting: Ares Capital 38%, FS KKR 25%, Blue Owl BDC 24%, Golub Capital 13%) as % of total debt portfolio at cost, from quarterly 10-Q filings. Non-accruals lag credit impairment by 1–2 quarters due to manager classification discretion. SERIES REVISION Sep 2026: starting level raised to ~2.0% (Jan 2025) from prior ~1.2% — prior series was understated because it approximated ARCC-only rates (~0.9%) rather than an industry-weighted average. FS KKR (second-largest BDC, ~25% of industry AUM) has run ~6–8% non-accruals at cost, pulling the weighted average well above ARCC-level figures. Revised series estimate: ARCC ~0.9% × 38% + FSK ~7.0% × 25% + OBDC ~0.6% × 24% + GBDC ~0.3% × 13% ≈ 2.0% (Jan 2025). The table now uses the four-BDC weighting (ARCC 38%, FSK 25%, OBDC 24%, GBDC 13%) as a quarterly step function, not interpolation. Q3 2026 (filed Nov 2026): ARCC 2.4, FSK 6.4, OBDC 2.9, GBDC 3.3 → ~3.6%. Next: Q4 10-Ks (Feb 2027). Sources: SEC EDGAR BDC 10-Q filings, Octus (formerly Reorg), PitchBook LCD BDC Monitor.</td>
             </tr>
             <tr>
               <td>Leveraged-loan dual-track default rate (%, T12M)</td>
-              <td>Normal &lt;2%<br>Warn &gt;3%<br>Alarm &gt;5%</td>
+              <td>OK &lt;3%<br>Watch 3–4.5%<br>Warning 4.5–6%<br>Alarm 6–10%<br>Crisis &gt;10%</td>
               <td>Trailing 12-month leveraged loan default rate — dual-track methodology (PitchBook LCD): counts payment defaults AND distressed liability management exercises (LMEs, amend-and-extend, out-of-court restructurings). Distinct from: (1) payment-only rate (PitchBook LCD by amount: 0.87% Aug 2026, 0.93% Jul 2026 — very low); (2) Fitch all-inclusive rate, which uses a broader distressed-exchange definition and reported ~6% for 2025 with ~65% via quiet restructurings. The dual-track measure (2.87–3.88% through 2026) is the standard comparator for private credit cycle monitoring. It peaked at ~4.2% in late 2025 and has been declining. Note: the divergence between payment-only (0.87%) and dual-track (2.87%) reflects the scale of LME activity — a structural stress signal even as headline defaults stay low. Sources: PitchBook LCD Monthly Default Report, Fitch Ratings Leveraged Finance Default Monitor.</td>
             </tr>
             <tr>
@@ -5184,22 +5184,22 @@
             </tr>
             <tr>
               <td>Avg leveraged loan bid (cents on $)</td>
-              <td>Normal &gt;98¢<br>Warn &lt;96¢<br>Alarm &lt;93¢</td>
+              <td>OK ≥97¢<br>Watch 94–97¢<br>Warning 87–94¢<br>Alarm 76–87¢<br>Crisis &lt;76¢</td>
               <td>Average bid price of the Morningstar LSTA US Leveraged Loan Index (par-weighted). Falling bid prices signal that secondary-market participants are demanding higher yields to hold the same loans, often ahead of covenant violations or rating downgrades. A sustained move below 96¢ implies that many borrowers would face materially higher financing costs if they needed to refinance in the secondary market. The combination of falling bid prices + rising LSTA distress ratio + low refinancing volumes is the classic refi-wall stress signal. Sources: Morningstar LSTA, PitchBook LCD.</td>
             </tr>
             <tr>
               <td>CLO equity trailing 12M return (%)</td>
-              <td>Normal &gt;8% pa<br>Warn &lt;5%<br>Alarm &lt;0%</td>
+              <td>OK ≥10%<br>Watch 5–10%<br>Warning 0–5%<br>Alarm −16–0%<br>Crisis &lt;−16%</td>
               <td>Estimated cash-on-cash return to CLO equity tranches over the trailing 12 months (industry aggregates from Palmer Square, Guggenheim, Wells Fargo CLO research). CLO equity is the most leveraged exposure to leveraged loan credit quality; deterioration in CLO equity returns typically precedes CLO deal turnovers and forced selling in the loan market. Falling returns also suppress new CLO issuance, which is the primary demand driver for leveraged loans — a negative feedback loop. Current five-year CLO new issuance record cycle has created significant equity tranche overhang. Sources: Palmer Square CLO Research, Wells Fargo CLO Strategy.</td>
             </tr>
             <tr>
               <td>Lev-loan refinancing volumes ($bn, monthly)</td>
-              <td>Normal &gt;$30B<br>Warn &lt;$20B<br>Alarm &lt;$10B</td>
+              <td>Ratio to T12M avg:<br>OK ≥80%<br>Watch 50–80%<br>Warning 30–50%<br>Alarm 15–30%<br>Crisis &lt;15%</td>
               <td>Monthly leveraged loan refinancing and repricing volumes (PitchBook LCD). Captures the ability of leveraged borrowers to roll maturing debt or reduce spread through repricing. A sustained collapse in refi volumes — whether due to lender risk aversion, rising base rates, or deteriorating credit quality — forces borrowers to rely on amend-and-extend or PIK mechanisms, or ultimately default. The Apr 2025 tariff shock caused a brief refi-market seize-up (~$18B) that partially reversed. The 2022-vintage maturity wall (peak Q4 2027) will become critical if refi volumes compress again in H1 2027. Source: PitchBook LCD, LSEG LPC.</td>
             </tr>
             <tr>
               <td>PIK toggle + amend-and-extend ($bn, monthly est.)</td>
-              <td>Normal &lt;$3B<br>Warn &gt;$5B<br>Alarm &gt;$8B</td>
+              <td>% of $1.8T mkt/yr (prov.):<br>OK &lt;4%<br>Watch 4–6%<br>Warning 6–8%<br>Alarm ≥8%</td>
               <td>Estimated monthly volume of distressed PIK (payment-in-kind interest elections) + A&amp;E (amend-and-extend) transactions in private credit and leveraged loans. Tracks the "distressed" subset only — not routine repricing or maturity extensions done from strength. PIK elections allow borrowers to defer cash interest by adding to principal; A&amp;E pushes maturities out 1–2 years to avoid formal default. Both are invisible in headline default statistics and are the primary mechanism behind Fitch's "quiet restructuring" phenomenon. SERIES REVISION Sep 2026: prior series was a near-perfect linear ramp ($3B→$15B over 21 months), clearly a spreadsheet extrapolation with no event-driven variation. Revised to quarterly-step estimates reflecting: (1) April 2025 tariff shock spike ~$9B as companies rushed to lock in A&amp;E before credit conditions tightened; (2) partial recovery May 2025 ~$6B post-tariff-pause; (3) gradual Q3–Q4 2025 re-escalation as LSTA distress ratio rose from 2.59% to 4.34%; (4) March 2026 spike ~$13B coinciding with LSTA peak at 7.23%. All values remain ~ estimates — no single authoritative monthly public source. Sources: Octus (formerly Reorg), PitchBook LCD, Lincoln International BDC Monitor.</td>
             </tr>
           </tbody>
